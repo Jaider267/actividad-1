@@ -1,0 +1,97 @@
+.home-page {
+  min-height: calc(100vh - 5.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  background: transparent;
+}
+
+.home-page-card {
+  width: min(100%, 420px);
+  padding: 2rem;
+  background: var(--panel-bg);
+  border-radius: 1.75rem;
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 35px 90px var(--card-shadow);
+}
+
+.home-page-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  color: #52525b;
+}
+
+.home-page-title {
+  margin-top: 1rem;
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1.02;
+}
+
+.home-page-copy {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.home-page-form {
+  margin-top: 2rem;
+}
+
+.home-page-field {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-page-label-field {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.home-page-input {
+  width: 100%;
+  border-radius: 0.85rem;
+  border: 1px solid var(--input-border);
+  background: var(--input-bg);
+  color: var(--text);
+  padding: 0.95rem 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-page-input:focus {
+  border-color: #4338ca;
+  box-shadow: 0 0 0 4px rgba(67, 56, 202, 0.14);
+}
+
+.home-page-button {
+  width: 100%;
+  height: 3rem;
+  border: none;
+  border-radius: 0.85rem;
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 14px 30px rgba(67, 56, 202, 0.18);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.home-page-button:hover:not(:disabled) {
+  background: var(--button-hover);
+  transform: translateY(-1px);
+}
+
+.home-page-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}

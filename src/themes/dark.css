@@ -1,0 +1,17 @@
+html.dark {
+  --page-bg: radial-gradient(circle at top, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.88) 40%, rgba(30, 41, 59, 1) 100%);
+  --text: #f8fafc;
+  --surface: rgba(15, 23, 42, 0.95);
+  --panel-bg: rgba(15, 23, 42, 0.96);
+  --panel-border: rgba(71, 85, 105, 0.45);
+  --card-shadow: rgba(0, 0, 0, 0.36);
+  --button-bg: #2563eb;
+  --button-hover: #1d4ed8;
+  --button-text: #ffffff;
+  --navbar-bg: rgba(15, 23, 42, 0.95);
+  --navbar-text: #e2e8f0;
+  --navbar-border: rgba(71, 85, 105, 0.4);
+  --text-muted: #94a3b8;
+  --input-bg: rgba(15, 23, 42, 0.92);
+  --input-border: rgba(71, 85, 105, 0.55);
+}

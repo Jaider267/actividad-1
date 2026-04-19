@@ -1,0 +1,75 @@
+.map-page {
+  min-height: calc(100vh - 5.5rem);
+  padding: 3rem 1.5rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-panel {
+  width: min(100%, 900px);
+  padding: 2.5rem;
+  background: var(--panel-bg);
+  border-radius: 2rem;
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 35px 90px var(--card-shadow);
+}
+
+.map-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.map-title {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  font-weight: 900;
+  color: var(--text);
+}
+
+.map-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.map-location {
+  border-radius: 1.75rem;
+  border: 1px solid var(--panel-border);
+  background: var(--surface);
+  padding: 1.5rem;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.map-location.active {
+  border-color: #f59e0b;
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.map-location:hover {
+  transform: translateY(-2px);
+}
+
+.map-location-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.map-location-copy {
+  margin-top: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.location-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: #f59e0b;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
